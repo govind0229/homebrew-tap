@@ -7,7 +7,7 @@
 # (or manually: sha256 of the macos-universal pkg below).
 cask "kubemonitor" do
   version "0.1.0"
-  sha256 "c766f0be81246c7abe54e5cb892fb7d30f3d9d2c323f680bc78ebce615c58fb0"
+  sha256 "91d44a9c72357796bcfab211fa221f57dea3debbb6d064379a14963356aa5a0d"
 
   url "https://github.com/govind0229/kubemonitor/releases/download/v#{version}/KubeMonitor-v#{version}-macos-universal.pkg"
   name "KubeMonitor"
@@ -17,6 +17,6 @@ cask "kubemonitor" do
   # .pkg install bypasses quarantine: no Gatekeeper prompt even unsigned.
   pkg "KubeMonitor-v#{version}-macos-universal.pkg"
 
-  uninstall pkgutil: "com.craftkube.kubemonitor",
+  uninstall pkgutil: "com.govind0229.kubemonitor",
             delete:  "/Applications/KubeMonitor.app"
 end
