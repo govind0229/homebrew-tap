@@ -16,8 +16,11 @@ cask "kubemonitor" do
 
   app "KubeMonitor.app"
 
-  # The app is unsigned (ad-hoc codesign only): remove quarantine or right-click → Open.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/KubeMonitor.app"], sudo: false
-  end
+  # No postflight/system_command stanzas: they would force `brew trust` on
+  # third-party taps. The app is unsigned — users right-click → Open once.
+  caveats <<~EOS
+    KubeMonitor is ad-hoc signed (not notarized). On first launch either
+    right-click → Open, or remove the quarantine flag:
+      xattr -dr com.apple.quarantine /Applications/KubeMonitor.app
+  EOS
 end
