@@ -7,7 +7,7 @@
 # (or manually: sha256 of the macos-universal pkg below).
 cask "kubemonitor" do
   version "0.1.0"
-  sha256 "91d44a9c72357796bcfab211fa221f57dea3debbb6d064379a14963356aa5a0d"
+  sha256 "9ad8db5b84ceff974507b69b33f6ddcb62bcb33a391a660ececbf88a4bd2d36c"
 
   url "https://github.com/govind0229/kubemonitor/releases/download/v#{version}/KubeMonitor-v#{version}-macos-universal.pkg"
   name "KubeMonitor"
