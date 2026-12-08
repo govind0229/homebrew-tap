@@ -6,8 +6,8 @@
 # so no token is needed. `version` and `sha256` are bumped by the release workflow
 # (or manually: sha256 of the macos-universal zip below).
 cask "kubemonitor" do
-  version "0.1.3"
-  sha256 "5a60fbb7ce2b317eee99e551a141b1f832786ee09642efc1975f6e56097429ae"
+  version "0.1.4"
+  sha256 "f78b3a746a3d707b68ce9947acf30cfd2ecb3d226da192d87179256eaf46e744"
 
   url "https://github.com/govind0229/kubemonitor/releases/download/v#{version}/KubeMonitor-v#{version}-macos-universal.zip"
   name "KubeMonitor"
